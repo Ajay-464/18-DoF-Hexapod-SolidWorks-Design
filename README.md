@@ -53,9 +53,6 @@ The project includes individual mechanical components, engineering drawings, and
 - `.SWP` – SolidWorks macros
 - `.MP4` – Design and assembly demonstration videos
 
-## Design Preview
-
-*Project screenshots and rendered images will be added here.*
 
 ## Project Objectives
 
